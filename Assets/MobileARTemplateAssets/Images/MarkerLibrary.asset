@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 848409ee8ba454f42a5ddff137688a27, type: 3}
+  m_Name: MarkerLibrary
+  m_EditorClassIdentifier: 
+  m_GuidLow: 4822385157580353449
+  m_GuidHigh: 8233236812285034665
+  m_DataStore:
+    m_Storage: []
+  m_Images:
+  - m_SerializedGuid:
+      m_GuidLow: 5179005894161285666
+      m_GuidHigh: 508193512187686020
+    m_SerializedTextureGuid:
+      m_GuidLow: 5540711009250412107
+      m_GuidHigh: 10741116140713238937
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: mmcs
+    m_Texture: {fileID: 2800000, guid: 9577864b8f4e4ce499616d9a381c1095, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5241817922897987647
+      m_GuidHigh: 15049857701311627951
+    m_SerializedTextureGuid:
+      m_GuidLow: 9503757355115270227
+      m_GuidHigh: 9056118383050248187
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: unity
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 4828429103868101510
+      m_GuidHigh: 15577147489937655442
+    m_SerializedTextureGuid:
+      m_GuidLow: 1807155615874101458
+      m_GuidHigh: 5594502919238698026
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: sfedu
+    m_Texture: {fileID: 0}
